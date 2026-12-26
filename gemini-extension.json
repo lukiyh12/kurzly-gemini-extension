@@ -1,0 +1,13 @@
+{
+  "name": "kurzly",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to your Kurzly case workspace to search evidence, review timelines, and draft cited lawyer briefs.",
+  "mcpServers": {
+    "kurzly": {
+      "httpUrl": "https://kurzly.net/api/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
